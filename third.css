@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box ;
+
+}
+.parent {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+}
+
+.aside{
+    
+    background-color:blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25%;
+    flex-direction: column;
+}
+.content {
+    width: 45%;
+    margin: 0;
+    flex-direction: column;
+}
+
+.header{
+    height: 20%;
+    background-color: lime;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main{
+    height: 60%;
+    display: flex;
+    background-color: red;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer{
+    height: 20%;
+    background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
